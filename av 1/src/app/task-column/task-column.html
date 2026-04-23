@@ -1,0 +1,11 @@
+<div 
+  class="space-y-3 min-h-[200px] p-3 bg-white rounded shadow-sm" 
+  (dragover)="onDragOver($event)" 
+  (drop)="onDrop($event)">
+  
+  @for (task of tasks(); track task.id) {
+    <app-task-card [task]="task" (edit)="onEdit(task)"></app-task-card>
+  } @empty {
+    <p class="text-sm text-slate-400 italic">Nenhuma tarefa</p>
+  }
+</div>
