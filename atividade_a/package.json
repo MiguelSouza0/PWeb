@@ -1,0 +1,16 @@
+{
+  "name": "atividade-a",
+  "version": "1.0.0",
+  "description": "Exercicio Objeto Exames (IFPB) em TypeScript",
+  "scripts": {
+    "start": "node exam.ts",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.5.1",
+    "typescript": "^7.0.2"
+  }
+}
